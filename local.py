@@ -11,7 +11,7 @@ db = client['news']
 def l_news():
     duplicates = db.duplicates
 
-    urls = {'https://www.eastbaytimes.com/location/california/bay-area/east-bay/contra-costa-county/central-contra-costa/walnut-creek/': 'Walnut Creek News',
+    urls = {'https://www.eastbaytimes.com/location/california/bay-area/east-bay/contra-costa-county/central-contra-costa/': 'Local News',
             'https://www.mercurynews.com/location/california/bay-area/south-bay/santa-clara-county/downtown-san-jose/': 'San Jose State News'}
 
     for i in urls:
